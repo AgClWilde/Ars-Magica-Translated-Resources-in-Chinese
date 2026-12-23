@@ -38,6 +38,51 @@
 
 - 原文：[Realms of Power — The Divine (Revised)](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/912488955cb0f9a157740fd32b5807159f43f8f1/reviewed/Ars%20Magica%205e%20-%20Realms%20of%20Power%20-%20The%20Divine%20%28Revised%29.md)
 
+**《魔法秘艺》第五版：《赫尔墨斯诸学派：真正血脉》（Houses of Hermes: True Lineages）**
+
+- 原文：[Houses of Hermes: True Lineages](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/912488955cb0f9a157740fd32b5807159f43f8f1/reviewed/Ars%20Magica%205e%20-%20Houses%20of%20Hermes%20-%20True%20Lineages.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《赫尔墨斯诸学派：社团》（Houses of Hermes: Societates）**
+
+- 原文：[Houses of Hermes: Societates](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/912488955cb0f9a157740fd32b5807159f43f8f1/reviewed/Ars%20Magica%205e%20-%20Houses%20of%20Hermes%20-%20Societates.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《赫尔墨斯诸学派：秘仪教团》（Houses of Hermes: Mystery Cults）**
+
+- 原文：[Houses of Hermes: Mystery Cults](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/912488955cb0f9a157740fd32b5807159f43f8f1/reviewed/Ars%20Magica%205e%20-%20Houses%20of%20Hermes%20-%20Mystery%20Cults.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《力量之界：下界》（Realms of Power: The Infernal）**
+
+- 原文：[Realms of Power: The Infernal](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Realms%20of%20Power%20-%20The%20Infernal.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《力量之界：魔法》（Realms of Power: Magic）**
+
+- 原文：[Realms of Power: Magic](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Realms%20of%20Power%20-%20Magic.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《力量之界：妖精》（Realms of Power: Faerie）**
+
+- 原文：[Realms of Power: Faerie](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Realms%20of%20Power%20-%20Faerie.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《人间领主》（Lords of Men）**
+
+- 原文：[Lords of Men](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Lords%20of%20Men.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《城市与行会》（City & Guild）**
+
+- 原文：[City & Guild](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20City%20%26%20Guild.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《艺术与学园》（Art & Academe）**
+
+- 原文：[Art & Academe](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Art%20%26%20Academe.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
 **《魔法秘艺》第五版：《结社誓言与章程》**
 
 - 原文：[ArM5 Covenant Oath](https://atlas-games.com/atlas-cms/resources/downloads/arm5covenantoath.pdf)
@@ -52,6 +97,12 @@
 
 #### 第三方资源
 
+**《魔法秘艺》第五版模组：《棘手的抉择》（Una elección espinosa）**
+
+- 作者：Óscar Estefanía Hernández
+- [中文译本（Markdown）](%E9%AD%94%E6%B3%95%E7%A7%98%E8%89%BA%20-%205E%E6%A8%A1%E7%BB%84%20-%20%E6%A3%98%E6%89%8B%E7%9A%84%E6%8A%89%E6%8B%A9/%E6%A3%98%E6%89%8B%E7%9A%84%E6%8A%89%E6%8B%A9.md)
+- AI 翻译，已经不同 AI 交叉校对，未经人工校对
+
 **《魔法秘艺》第五版角色创建指南**
 
 - 原文：[Ars Magica: Creación de personaje](https://arsrolica.wordpress.com/wp-content/uploads/2021/01/ars-ref-personaje-1.pdf)
@@ -65,23 +116,6 @@
 
 - 原文：[An Ars Magica (5th ed.) Primer for Magi](https://forum.atlas-games.com/t/praecepta-hermetica-an-extended-primer-for-ars-magica/177622/7)
 - 作者：Guillaume Didier
-
-### 正在校对
-
-- **《赫尔墨斯诸学派：社团》（Houses of Hermes: Societates）**
-  - [原文](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/912488955cb0f9a157740fd32b5807159f43f8f1/reviewed/Ars%20Magica%205e%20-%20Houses%20of%20Hermes%20-%20Societates.md)
-
-- **《赫尔墨斯诸学派：真正血脉》（Houses of Hermes: True Lineages）**
-  - [原文](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/912488955cb0f9a157740fd32b5807159f43f8f1/reviewed/Ars%20Magica%205e%20-%20Houses%20of%20Hermes%20-%20True%20Lineages.md)
-
-- **《赫尔墨斯诸学派：秘仪教团》（Houses of Hermes: Mystery Cults）**
-  - [原文](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/912488955cb0f9a157740fd32b5807159f43f8f1/reviewed/Ars%20Magica%205e%20-%20Houses%20of%20Hermes%20-%20Mystery%20Cults.md)
-
-### 正在翻译
-
-- **《力量之界：下界域》（Realms of Power: The Infernal）**
-  - [原文](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Realms%20of%20Power%20-%20The%20Infernal.md)
-
 
 ## 其他工具
 
