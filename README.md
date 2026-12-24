@@ -53,6 +53,36 @@
 - 原文：[Houses of Hermes: Mystery Cults](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/912488955cb0f9a157740fd32b5807159f43f8f1/reviewed/Ars%20Magica%205e%20-%20Houses%20of%20Hermes%20-%20Mystery%20Cults.md)
 - AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
 
+**《魔法秘艺》第五版：《结社》（Covenants）**
+
+- 原文：[Covenants](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Covenants.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《学徒》（Apprentices）**
+
+- 原文：[Apprentices](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Magic%20-%20Apprentices.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《龙套》（Grogs）**
+
+- 原文：[Grogs](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Social%20-%20Grogs.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《赫尔墨斯传说》（Legends of Hermes）**
+
+- 原文：[Legends of Hermes](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Legends%20of%20Hermes.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《穿越庇护：详设结社》（Through the Aegis: Developed Covenants）**
+
+- 原文：[Through the Aegis: Developed Covenants](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Through%20the%20Aegis%20-%20Developed%20Covenants.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
+**《魔法秘艺》第五版：《变革神话欧洲》（Transforming Mythic Europe）**
+
+- 原文：[Transforming Mythic Europe](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Transforming%20Mythic%20Europe.md)
+- AI 翻译，已经不同 AI 交叉校对，尚未经人工复核
+
 **《魔法秘艺》第五版：《力量之界：下界》（Realms of Power: The Infernal）**
 
 - 原文：[Realms of Power: The Infernal](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Realms%20of%20Power%20-%20The%20Infernal.md)
