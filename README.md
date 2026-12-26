@@ -121,6 +121,42 @@
 
 - 原文：[Supplemental Spell Guidelines](https://www.atlas-games.com/pdf_storage/ArM5Guidelines.pdf)
 
+**《魔法秘艺》第五版模组：《引子集》（Hooks）**
+
+- 原文：[Hooks](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Hooks.md)
+- [中文译本（Markdown）](%E9%AD%94%E6%B3%95%E7%A7%98%E8%89%BA%20-%205E%E6%A8%A1%E7%BB%84%20-%20%E5%BC%95%E5%AD%90%E9%9B%86/%E5%BC%95%E5%AD%90%E9%9B%86.md)
+- AI 翻译，已由 AI 对照原文校对两遍，尚未经人工复核
+
+**《魔法秘艺》第五版模组：《卡莱贝斯的破碎结社》（The Broken Covenant of Calebais）**
+
+- 原文：[The Broken Covenant of Calebais](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Adventure%20-%20Broken%20Covenant%20of%20Calebais.md)
+- [中文译本（Markdown）](%E9%AD%94%E6%B3%95%E7%A7%98%E8%89%BA%20-%205E%E6%A8%A1%E7%BB%84%20-%20%E5%8D%A1%E8%8E%B1%E8%B4%9D%E6%96%AF%E7%9A%84%E7%A0%B4%E7%A2%8E%E7%BB%93%E7%A4%BE/%E5%8D%A1%E8%8E%B1%E8%B4%9D%E6%96%AF%E7%9A%84%E7%A0%B4%E7%A2%8E%E7%BB%93%E7%A4%BE.md)
+- AI 翻译，已由 AI 对照原文校对两遍，尚未经人工复核
+
+**《魔法秘艺》第五版模组：《神话欧洲故事集》（Tales of Mythic Europe）**
+
+- 原文：[Tales of Mythic Europe](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Tales%20of%20Mythic%20Europe.md)
+- [中文译本（Markdown）](%E9%AD%94%E6%B3%95%E7%A7%98%E8%89%BA%20-%205E%E6%A8%A1%E7%BB%84%20-%20%E7%A5%9E%E8%AF%9D%E6%AC%A7%E6%B4%B2%E6%95%85%E4%BA%8B%E9%9B%86/%E7%A5%9E%E8%AF%9D%E6%AC%A7%E6%B4%B2%E6%95%85%E4%BA%8B%E9%9B%86.md)
+- AI 翻译，已由 AI 对照原文校对两遍，尚未经人工复核
+
+**《魔法秘艺》第五版模组：《力量故事集》（Tales of Power）**
+
+- 原文：[Tales of Power](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Tales%20of%20Power.md)
+- [中文译本（Markdown）](%E9%AD%94%E6%B3%95%E7%A7%98%E8%89%BA%20-%205E%E6%A8%A1%E7%BB%84%20-%20%E5%8A%9B%E9%87%8F%E6%95%85%E4%BA%8B%E9%9B%86/%E5%8A%9B%E9%87%8F%E6%95%85%E4%BA%8B%E9%9B%86.md)
+- AI 翻译，已由 AI 对照原文校对两遍，尚未经人工复核
+
+**《魔法秘艺》第五版模组：《三述故事集》（Thrice-Told Tales）**
+
+- 原文：[Thrice-Told Tales](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Thrice-Told%20Tales.md)
+- [中文译本（Markdown）](%E9%AD%94%E6%B3%95%E7%A7%98%E8%89%BA%20-%205E%E6%A8%A1%E7%BB%84%20-%20%E4%B8%89%E8%BF%B0%E6%95%85%E4%BA%8B%E9%9B%86/%E4%B8%89%E8%BF%B0%E6%95%85%E4%BA%8B%E9%9B%86.md)
+- AI 翻译，已由 AI 对照原文校对两遍，尚未经人工复核
+
+**《魔法秘艺》第五版模组：《震怒之日》（Dies Irae）**
+
+- 原文：[Dies Irae](https://github.com/OriginalMadman/Ars-Magica-Open-License/blob/main/reviewed/Ars%20Magica%205e%20-%20Dies%20Irae%20-%20A%20Book%20of%20Wrathful%20Days.md)
+- [中文译本（Markdown）](%E9%AD%94%E6%B3%95%E7%A7%98%E8%89%BA%20-%205E%E6%A8%A1%E7%BB%84%20-%20%E9%9C%87%E6%80%92%E4%B9%8B%E6%97%A5/%E9%9C%87%E6%80%92%E4%B9%8B%E6%97%A5.md)
+- AI 翻译，已由 AI 对照原文校对两遍，尚未经人工复核
+
 **《魔法秘艺》第四版模组：《承诺，承诺》（Promises, Promises）**
 
 - 原文：[An Introduction to Ars Magica: Promises, Promises](https://www.atlas-games.com/pdf_storage/promises.pdf)
